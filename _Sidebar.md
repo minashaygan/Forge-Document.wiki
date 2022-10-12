@@ -1,1 +1,0 @@
-# [introduction](https://learn.microsoft.com/en-us/azure/azure-portal/get-subscription-tenant-id)
