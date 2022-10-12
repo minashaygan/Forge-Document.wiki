@@ -7,5 +7,7 @@
 3. In the Name section, choose a name for the web app name.
 4. In the Runtime stack section, select `Node 14 LTS`.
 5. In the Region section, select `Canada east`.
-
 **Do not change anything and click `Review + create`.**
+6. go to the configuration section. **For this part, please read the configuration in the Azure document**
+
+
