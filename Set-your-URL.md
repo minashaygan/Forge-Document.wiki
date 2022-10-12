@@ -3,3 +3,4 @@
 
 
 # Set custom domains in Azure
+[test](./Create-app-in-forge-developer-portal)
