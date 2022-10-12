@@ -94,3 +94,28 @@ value: past this value (https://autodeskviewer.com/viewers/latest)
 ***
 
 # Create URL
+
+***
+
+# Build Autodesk forge code in Azure
+I recommended to you, use VS Code.
+ Please make sure you use the following version of `node` for deploying to production, otherwise you will encounter errors.
+
+### server
+
+> In VS code, make sure to move `shared` folder to `server` directory when deploying to production. This requires to update the imports in the following directories:
+>
+> - `server/router/App.js`
+> - `server/router/Index.js`
+> - `server/app.js`
+after that, right-click on the server folder and choose to Deploy to Web App
+```shell
+Node version: lts/fermium -> v14.x
+```
+
+### client
+
+> Make sure the `shared` folder is in root directory before you run the build script `npm run build` for deploying to production.
+> Also make sure to move `dist` folder to `assets` directory after building the client. Then upload the `assets` folder to the static website container (Azure Storage).
+```shell
+Node version: lts/erbium -> v12.x
