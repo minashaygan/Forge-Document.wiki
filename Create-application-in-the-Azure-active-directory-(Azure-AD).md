@@ -5,7 +5,7 @@
 1. in the [Azure Active Directory](https://portal.azure.com/?Microsoft_Azure_Education_correlationId=c0ba2f6c-77f6-4c42-bc21-de416980632e#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview), Go to the App registration, and select `New registration`.
 2. Just choose a name for your application.
 3. Select `Register`.
-4. You need `Application (client) ID` and `Directory (tenant) ID` in the (configuration in Azure).
+4. You need `Application (client) ID` and `Directory (tenant) ID` in the configuration in the Azure document.
 
 # Certificate
 1. After that, go to the `Certificate & secrets` and create a new client secret.
