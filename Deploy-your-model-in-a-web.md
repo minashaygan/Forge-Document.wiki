@@ -41,7 +41,7 @@
 3. Select `Register`.
 4. You need `Application (client) ID` and `Directory (tenant) ID` in the configuration in the Azure document.
 
-# Certificate
+### Certificate
 1. After that, go to the `Certificate & secrets` and create a new client secret.
 2. choose `rbac` for the description and choose 24 months for Expires section.
 3. You need the value for configuration in Azure and COPY it right before creating a new client (**ATTENTION: you can only see the value once and please make sure you copy it**)
@@ -74,7 +74,7 @@ value: *
 value: prod
 11. name: <FORGE_API_URL>,
 value: `https://developer.api.autodesk.com`
-### the value of this part is in the forge developer app
+>  the value of this part is in the forge developer app
 12. name: <FORGE_CALLBACK_URL>,
 value: <YOUR_APP_URL>/oauth/callback. (**You can find it in the forge developer portal**)
 13. name: <FORGE_CLIENT_ID>,
