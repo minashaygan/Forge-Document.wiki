@@ -5,15 +5,18 @@
 Use the following template to create `.env` file for local development.
 
 > There are multiple ways to set the environmental variables in the development environment. You can find the documentation to setup these variables (depending on your platform and IDE) on the web.
+
+For deploying local in windows you have to write `$env:` before every variable and run these variables in your terminal
+ 
 ```shell
 ENV=local
 ```
 
 ## Production
 
-For production use case you should set the following environmental variables in your app configuration.
+For the production use case you should set the following environmental variables in your app configuration.
 
-> You can find the documentation to setup these variables (depending on your cloud provider) on the web.
+> You can find the documentation to set up these variables (depending on your cloud provider) on the web.
 ```shell
 ENV=prod
 ASSET_ROOT=<STATIC_WEBSITE_URL>
