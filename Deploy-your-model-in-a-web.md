@@ -87,7 +87,7 @@ value:
 16. name: <FORGE_ENV>
 value: AutodeskProduction
 17. name: <LMV_URL>
-value: past this value (https://autodeskviewer.com/viewers/latest)
+value: past this value (https://developer.api.autodesk.com/modelderivative/v2/viewers/)
 
 ***
 # Create URL in [IONOS](https://login.ionos.ca/?ac=OM.CA.CA287K417301T7073a&shoplogin=enabled&linkId=hd.nav.login&ucuoId=PUAC:default.WH.CA-20221017224851-EECE07C973538C455A5D09423A00DDE8.TClxa6a&_gl=1*10x6763*_ga*ODg4MTYxMTEuMTY2NTA5ODAzOA..*_ga_29DKNVLRWX*MTY2NjAzOTczNC4zLjAuMTY2NjAzOTczNC42MC4wLjA.)
